@@ -1,0 +1,102 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Result results",
+      "transformation": {
+        "fields": [
+          "package_id",
+          "name",
+          "normalized_name",
+          "description",
+          "version",
+          "app_version",
+          "stars",
+          "deprecated",
+          "signed",
+          "signatures",
+          "security_summary",
+          "repository",
+          "repository_url",
+          "publisher",
+          "verified_publisher",
+          "source",
+          "scraped_at"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "package_id": {
+            "label": "Package Id",
+            "format": "text"
+          },
+          "name": {
+            "label": "Name",
+            "format": "text"
+          },
+          "normalized_name": {
+            "label": "Normalized Name",
+            "format": "text"
+          },
+          "description": {
+            "label": "Description",
+            "format": "text"
+          },
+          "version": {
+            "label": "Version",
+            "format": "text"
+          },
+          "app_version": {
+            "label": "App Version",
+            "format": "text"
+          },
+          "stars": {
+            "label": "Stars",
+            "format": "text"
+          },
+          "deprecated": {
+            "label": "Deprecated",
+            "format": "text"
+          },
+          "signed": {
+            "label": "Signed",
+            "format": "text"
+          },
+          "signatures": {
+            "label": "Signatures",
+            "format": "text"
+          },
+          "security_summary": {
+            "label": "Security Summary",
+            "format": "text"
+          },
+          "repository": {
+            "label": "Repository",
+            "format": "text"
+          },
+          "repository_url": {
+            "label": "Repository Url",
+            "format": "link"
+          },
+          "publisher": {
+            "label": "Publisher",
+            "format": "text"
+          },
+          "verified_publisher": {
+            "label": "Verified Publisher",
+            "format": "text"
+          },
+          "source": {
+            "label": "Source",
+            "format": "text"
+          },
+          "scraped_at": {
+            "label": "Scraped At",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

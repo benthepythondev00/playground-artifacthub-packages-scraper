@@ -1,0 +1,26 @@
+{
+  "title": "Artifact Hub Packages Scraper - Helm and OCI Data Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Package query",
+      "type": "string",
+      "description": "Helm, OCI or package keywords.",
+      "editor": "textfield",
+      "default": "nginx",
+      "prefill": "nginx"
+    },
+    "maxResults": {
+      "title": "Maximum results",
+      "type": "integer",
+      "description": "Maximum records saved to the default dataset.",
+      "editor": "number",
+      "default": 3,
+      "prefill": 3,
+      "minimum": 1,
+      "maximum": 1000
+    }
+  },
+  "required": []
+}

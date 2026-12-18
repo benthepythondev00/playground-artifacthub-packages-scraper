@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Artifact Hub package explorer | Apify JSON schema and examples</title>
+<meta name="description" content="Validate an Artifact Hub Packages Scraper request, compare Helm chart and app versions, and export Python or cURL. Inspect package JSON locally.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231453b4' d='M1 8 16 0 31 8V24L16 32 1 24Z'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Artifact Hub package explorer","applicationCategory":"DeveloperApplication","operatingSystem":"Any with a modern browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"An offline JSON schema explorer and request generator for the Artifact Hub Packages Scraper on Apify.","isBasedOn":"https://apify.com/benthepythondev/artifacthub-packages-scraper"}
+</script>
+<style>__STYLE__</style>
+</head>
+<body>
+<header><div class="wrap line">
+<h1><svg aria-hidden="true" width="36" height="40" viewBox="0 0 36 40" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><path d="M2 10 18 2l16 8v19l-16 9L2 29Z M2 10l16 9 16-9M18 19v19M10 6l16 9v8"/></svg>Artifact Hub package explorer</h1>
+<a href="https://apify.com/benthepythondev/artifacthub-packages-scraper" target="_blank" rel="noopener noreferrer">Open Actor on Apify</a>
+</div></header>
+<main class="wrap">
+<section aria-labelledby="create">
+<h2 id="create">Build a request</h2>
+<p>Prepare a package search offline. Only running the exported code contacts Apify.</p>
+<div class="line heading"><label for="json">Input JSON</label><button id="reset">Reset input</button></div>
+<textarea id="json" aria-describedby="estimate" rows="4" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<div id="estimate" role="status"></div>
+<details><summary>Input schema and limits</summary>
+<p>Both fields are optional. The Actor defaults to “nginx” and 3 results. Its schema allows 1 to 1,000, but the upstream search accepts at most 60 in one request. This Actor makes one request.</p>
+<pre id="input"></pre></details>
+<div class="line heading"><h3>Code sample</h3><select id="lang" aria-label="Export format"><option value="packages.sh">cURL</option><option value="packages.py">Python</option><option value="input.json">JSON</option></select></div>
+<div class="code">
+<div class="line"><button class="primary" id="copy">Copy code</button><button id="save">Download</button><span id="feedback" role="status"></span></div>
+<pre id="code" tabindex="0" aria-label="Generated code"></pre>
+</div>
+<p id="setup"></p>
+<details><summary>What does a run cost?</summary>
+<p>On the Apify Free tier, a 512 MB run costs $0.00005 to start plus $0.002 per saved row. Three rows cost $0.00605. The generated scripts set a charge ceiling using those rates. Check current prices before running.</p></details>
+</section>
+<section aria-labelledby="compare">
+<h2 id="compare">Compare packages</h2>
+<p id="origin"></p>
+<div class="actions"><button id="import">Load dataset JSON</button><input id="file" type="file" accept=".json,application/json" hidden><button id="restore" hidden>Restore sample</button></div>
+<p role="alert" id="problem"></p>
+<div class="matrix">
+<div class="columns" aria-hidden="true"><span>Repository / package</span><span>Package</span><span>App</span></div>
+<div id="packages" role="group" aria-label="Select a package to inspect"></div>
+</div>
+<p class="hint">For Helm charts, Package shows the chart version. App shows the version of the software it installs.</p>
+<div class="line heading"><h3>Inspect fields</h3><select id="view" aria-label="Schema view">
+<option value="fields">Field values</option><option value="raw">Row JSON</option><option value="row">Import schema</option><option value="dataset">Dataset view</option><option value="output">Output links</option></select></div>
+<p id="selected" role="status"></p>
+<input id="search" type="search" aria-label="Filter fields by name" placeholder="Filter fields by name">
+<div id="fields"></div>
+<pre id="raw" tabindex="0" hidden></pre>
+<details><summary>How should I read the security fields?</summary>
+<p>Verified publisher indicates control of the repository. Signed refers to the package signature. Neither proves a package is safe. A null security summary means no counts were supplied. A zero is a reported count.</p></details>
+</section>
+</main>
+<footer class="wrap">Actor build 1.0.1. Schema and rates checked on 18 December 2026. Files stay in this browser.</footer>
+<script>__SCRIPT__</script>
+</body></html>

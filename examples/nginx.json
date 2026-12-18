@@ -1,0 +1,75 @@
+[
+  {
+    "package_id": "bec45f52-fe90-46a1-b6eb-a3dcd9bb203f",
+    "name": "nginx",
+    "normalized_name": "nginx",
+    "description": "NGINX Open Source is a web server that can be also used as a reverse proxy, load balancer, and HTTP cache. Recommended for high-demanding sites due to its ability to provide faster content.",
+    "version": "25.2.22",
+    "app_version": "1.31.11",
+    "stars": 107,
+    "deprecated": false,
+    "signed": true,
+    "signatures": [
+      "cosign"
+    ],
+    "security_summary": {
+      "low": 0,
+      "high": 10,
+      "medium": 0,
+      "unknown": 0,
+      "critical": 0
+    },
+    "repository": "bitnami",
+    "repository_url": "https://charts.bitnami.com/bitnami",
+    "publisher": "bitnami",
+    "verified_publisher": true,
+    "source": "Artifact Hub",
+    "scraped_at": "2026-12-18T02:06:50.853646+00:00"
+  },
+  {
+    "package_id": "ba70c546-4f86-4d82-b414-0bd0f47fc731",
+    "name": "nginx",
+    "normalized_name": "nginx",
+    "description": "Nginx is a high-performance HTTP server and reverse proxy.",
+    "version": "0.16.22",
+    "app_version": "1.31.11",
+    "stars": 7,
+    "deprecated": false,
+    "signed": true,
+    "signatures": [
+      "cosign"
+    ],
+    "security_summary": {
+      "low": 0,
+      "high": 3,
+      "medium": 1,
+      "unknown": 0,
+      "critical": 0
+    },
+    "repository": "cloudpirates-nginx",
+    "repository_url": "oci://registry-1.docker.io/cloudpirates/nginx",
+    "publisher": "cloudpirates",
+    "verified_publisher": true,
+    "source": "Artifact Hub",
+    "scraped_at": "2026-12-18T02:06:50.853707+00:00"
+  },
+  {
+    "package_id": "78bb67fd-db9b-431c-ba79-b3039a712b0f",
+    "name": "Nginx",
+    "normalized_name": "nginx",
+    "description": "Falco rules for securing Nginx",
+    "version": "1.0.0",
+    "app_version": null,
+    "stars": 2,
+    "deprecated": false,
+    "signed": false,
+    "signatures": null,
+    "security_summary": null,
+    "repository": "security-hub",
+    "repository_url": "https://github.com/falcosecurity/cloud-native-security-hub/resources/falco",
+    "publisher": "falco",
+    "verified_publisher": false,
+    "source": "Artifact Hub",
+    "scraped_at": "2026-12-18T02:06:50.858939+00:00"
+  }
+]

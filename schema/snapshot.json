@@ -1,0 +1,21 @@
+{
+  "actor": "benthepythondev/artifacthub-packages-scraper",
+  "id": "Hr35O09Sol4gdVugt",
+  "build": "1.0.1",
+  "buildId": "3a9PFhTDNM8Rzd9ma",
+  "memory": 512,
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 5e-05,
+      "BRONZE": 4.5e-05,
+      "SILVER": 4.25e-05,
+      "GOLD": 4e-05
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.002,
+      "BRONZE": 0.0018,
+      "SILVER": 0.0017,
+      "GOLD": 0.0016
+    }
+  }
+}

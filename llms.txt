@@ -1,0 +1,11 @@
+# Artifact Hub package explorer
+
+> Offline input validation and code samples for the Artifact Hub Packages Scraper. The Actor accepts a package query and a result count. Use 1 to 60 results per request for build 1.0.1.
+
+## References
+
+- [Actor and current pricing](https://apify.com/benthepythondev/artifacthub-packages-scraper)
+- [Setup and field interpretation](https://github.com/benthepythondev00/playground-artifacthub-packages-scraper)
+- [Actor input](https://raw.githubusercontent.com/benthepythondev00/playground-artifacthub-packages-scraper/main/schema/input.json)
+- [Example rows from the local parser](https://raw.githubusercontent.com/benthepythondev00/playground-artifacthub-packages-scraper/main/examples/nginx.json)
+- [Python sample with explicit run option](https://raw.githubusercontent.com/benthepythondev00/playground-artifacthub-packages-scraper/main/examples/packages.py)
